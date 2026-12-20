@@ -31,3 +31,10 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** 16 stations at real sites in four roles (hub, supply, lane, relay), spaced by the 348 km reach and the 512 km maximum hop; 7 bases + 1 spare UAV (option D: 96 % on time, against 75 % with option A). Requirements v2.0: 9 system requirements and 10 technical requirements, each with a value and a pass test.
 - **Affects:** 01 siting, 03 requirements, SR-06 (stock), SR-08 (availability).
 
+<!-- IT-3 -->
+## IT-3 · Concept: opening-roof box → staffed heated hangar (C2)
+
+- **Problem:** an opening roof exposes the whole bay at −45 °C and in snow, and an unmanned box cannot do the inspection and battery swap.
+- **Decision:** morphological matrix → weighted Pugh (C2 and C5 tie at +0.6) → **C2 Arctic-protected**: a staffed heated hall with a two-door airlock and fuel dispensed inside. Design v3.0 still used an unpowered dolly and a winch.
+- **Affects:** 05 concept selection; subsystems SS1 to SS6; SR-04.
+
