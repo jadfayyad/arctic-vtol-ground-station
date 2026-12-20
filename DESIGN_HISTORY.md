@@ -38,3 +38,10 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** morphological matrix → weighted Pugh (C2 and C5 tie at +0.6) → **C2 Arctic-protected**: a staffed heated hall with a two-door airlock and fuel dispensed inside. Design v3.0 still used an unpowered dolly and a winch.
 - **Affects:** 05 concept selection; subsystems SS1 to SS6; SR-04.
 
+<!-- IT-4 -->
+## IT-4 · Interfaces: haul mechanism moved underground
+
+- **Problem:** the haul rope and drive on the floor crossed the doors, the airlock seals and the operator's walkway, and froze in snow.
+- **Decision:** the capstan drive, return pulley and rope loop run in a rope channel below floor level. The doors close over flush thresholds with heaters and notch seals.
+- **Affects:** the interface register grew from 25 to 51 interfaces (27 internal, 24 external) in an N² DSM, with 4 managed closely (UAV ↔ deck and clamp, station control ↔ doors and platform, power → every subsystem, comms ↔ control centre). Parts in CAD SS2.2 and SS2.3; risks R10 and R11.
+
