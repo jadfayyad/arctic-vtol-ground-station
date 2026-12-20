@@ -45,3 +45,10 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** the capstan drive, return pulley and rope loop run in a rope channel below floor level. The doors close over flush thresholds with heaters and notch seals.
 - **Affects:** the interface register grew from 25 to 51 interfaces (27 internal, 24 external) in an N² DSM, with 4 managed closely (UAV ↔ deck and clamp, station control ↔ doors and platform, power → every subsystem, comms ↔ control centre). Parts in CAD SS2.2 and SS2.3; risks R10 and R11.
 
+<!-- IT-5 -->
+## IT-5 · Power: grid limit 45 kW vs ~65 kW peak → generator and load management
+
+- **Problem:** the host grid allows 45 kW, but heaters, door actuators, the platform drive, the fuel pump and the battery chargers together peak at about 62–65 kW (62.11 kW with every load on).
+- **Decision:** a 50 kW diesel generator behind an automatic transfer switch, a 3 kVA online UPS for controls and radio, and load management in station control (defer charging first). A 65 kW grid supply is kept as an option.
+- **Affects:** SS4 architecture; SR-07 and TR-08; interfaces IR-E-1 to IR-E-4 and IR-S-3 (generator placement); risks R7 and R8. The simulated peak with load management is 42.1 kW (−20 °C) and 43.5 kW (−40 °C).
+
