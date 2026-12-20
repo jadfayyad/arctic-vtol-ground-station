@@ -60,3 +60,10 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Evidence:** recovery in 257 s with 0 interlock faults; 0.01–0.26 m touchdown error in 8 of 10 weather cases; a Monte Carlo of 1,918 turnarounds with P95 37 min.
 - **Affects:** 08 integration and V&V; TR-01 to TR-08; risks R1, R2, R3, R7 and R12.
 
+<!-- IT-7 -->
+## IT-7 · CAD v3.0 → v3.1: longer airlock
+
+- **Problem:** the inner door hit the UAV when it opened.
+- **Decision:** the airlock goes from 7.0 to 9.5 m. The outer door, apron and rails move 2.5 m out, and the platform parks at 16.7 m in the airlock and 27.0 m outside.
+- **Affects:** 07 CAD; the simulation layout (`gs_params.m`).
+
