@@ -1,0 +1,49 @@
+Weather: snow  (-20 degC, wind 12 m/s from 45 deg, visibility 600 m / 60 m near the ground)
+
+===== TURNAROUND TIMELINE =====
+ 0  Idle (call received)         start    0.0 s   duration   20.0 s
+ 1  Inner door opening           start   20.0 s   duration   13.3 s
+ 2  Platform bay -> airlock      start   33.3 s   duration   37.1 s
+ 3  Inner door closing           start   70.5 s   duration   12.5 s
+ 4  Outer door opening           start   82.9 s   duration   13.3 s
+ 5  Platform extending           start   96.2 s   duration   37.1 s
+ 6  Landing (laser-aided)        start  133.4 s   duration   21.4 s
+ 7  Securing UAV                 start  154.8 s   duration   10.0 s
+ 8  Platform retracting          start  164.8 s   duration   37.1 s
+ 9  Outer door closing           start  202.0 s   duration   12.5 s
+10  Inner door opening           start  214.4 s   duration   13.3 s
+11  Platform airlock -> bay      start  227.7 s   duration   37.1 s
+12  Inner door closing           start  264.9 s   duration   12.5 s
+13  Done                         start  277.4 s   duration    NaN s
+Station sequence total: 257.4 s (4.3 min)
+Outer door open for: 130.8 s, inner door open total: 124.5 s, interlock faults: 0
+
+===== DOOR ACTUATORS (two per door, values are the pair) =====
+Inner door: max angle 89.9 deg, pull force max 28.5 kN (14.2 kN per actuator), stroke 2.089 -> 1.056 m
+Outer door: max angle 89.9 deg, pull force max 28.4 kN (14.2 kN per actuator), stroke 2.089 -> 1.056 m
+
+===== LANDING =====
+Touchdown error: x -0.017 m, y -0.001 m (|e| = 0.017 m), sink rate -0.24 m/s
+Go-arounds: 0   off-deck: 0   diverted: 0
+Landing aid in the final 10 m: laser 66 %, RTK fixed 34 %, RTK float 0 %, GNSS 0 %; laser SNR min 761
+Icing at the end: 0.00   shelter wake at the UAV: D max 0.00, downdraft max 0.0 m/s   rotor cap (cold battery) 145 N
+Door seal breakaway (frozen, with heaters): 2.3 kN per door; rail friction x2.0
+Laser acquired at t = 103.2 s
+Hover in wind: wing lift -84..198 N (weight 343 N), rotor thrust total 135..437 N
+Rotor saturation (any rotor at idle or max) 17.0 % of the hover time; pusher 0..35 N (max 60 N), at limit 0.0 %
+On the deck outside: wing lift up to 59 N = 17 % of the weight (clamp holds it)
+Attitude while landed: max tilt 0.0 deg
+Door passage clearance: lateral 1.65 m to the frame (opening 6.8 m), 3.27 m below the open door panel
+
+===== TEMPERATURES (degC) =====
+Bay air        min    3.00   max   10.13   end    6.15
+Airlock air    min  -17.89   max    4.37   end   -0.86
+Platform       min    5.85   max   10.00   end    5.85
+UAV            min  -20.00   max  -16.85   end  -16.85
+Bay floor      min    9.97   max   10.00   end    9.97
+Airlock floor  min   -0.07   max    0.01   end   -0.07
+Bay BELOW 5 degC for 71.3 s (from 236.0 s)
+
+===== POWER =====
+Peak 42.1 kW of 45 kW grid limit   (doors 1.64, platform 1.32, heaters 42.0 kW peak)
+Energy over 330 s: 2.2 kWh

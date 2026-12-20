@@ -52,3 +52,11 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** a 50 kW diesel generator behind an automatic transfer switch, a 3 kVA online UPS for controls and radio, and load management in station control (defer charging first). A 65 kW grid supply is kept as an option.
 - **Affects:** SS4 architecture; SR-07 and TR-08; interfaces IR-E-1 to IR-E-4 and IR-S-3 (generator placement); risks R7 and R8. The simulated peak with load management is 42.1 kW (−20 °C) and 43.5 kW (−40 °C).
 
+<!-- IT-6 -->
+## IT-6 · Simulink v1 → v4: rails, airlock, laser beacon
+
+- **Problem:** the dolly and winch needed an operator outside at −45 °C, and GNSS alone cannot put the UAV on a 5 × 5 m deck at night in snow.
+- **Decision:** a powered platform on rails, an airlock with an inner and outer door, and a laser/IR beacon with RTK. The Simulink digital twin replaced the freezer prototype.
+- **Evidence:** recovery in 257 s with 0 interlock faults; 0.01–0.26 m touchdown error in 8 of 10 weather cases; a Monte Carlo of 1,918 turnarounds with P95 37 min.
+- **Affects:** 08 integration and V&V; TR-01 to TR-08; risks R1, R2, R3, R7 and R12.
+
