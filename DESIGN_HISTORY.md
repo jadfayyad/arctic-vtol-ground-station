@@ -24,3 +24,10 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** Mitsubishi SE-VTOL, a 35 kg hybrid with a gasoline engine for cruise and a battery for vertical lift. Turnaround becomes refuelling plus a 5 min lift-battery swap.
 - **Affects:** SR-02 (restore energy), TR-10 (35 kg, 3.4 m span); a new SS3 Fuel subsystem; SS4 gets battery swap and charging; UAV modifications (insulated lift battery, IR detector); risks R4, R5 and R6.
 
+<!-- IT-2 -->
+## IT-2 · Network and requirements: stations v1.1, requirements v2.0
+
+- **Problem:** stations at "NSR ports" could not be sized, and most requirement values were [TBD].
+- **Decision:** 16 stations at real sites in four roles (hub, supply, lane, relay), spaced by the 348 km reach and the 512 km maximum hop; 7 bases + 1 spare UAV (option D: 96 % on time, against 75 % with option A). Requirements v2.0: 9 system requirements and 10 technical requirements, each with a value and a pass test.
+- **Affects:** 01 siting, 03 requirements, SR-06 (stock), SR-08 (availability).
+
