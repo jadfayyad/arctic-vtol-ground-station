@@ -67,3 +67,7 @@ Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the pr
 - **Decision:** the airlock goes from 7.0 to 9.5 m. The outer door, apron and rails move 2.5 m out, and the platform parks at 16.7 m in the airlock and 27.0 m outside.
 - **Affects:** 07 CAD; the simulation layout (`gs_params.m`).
 
+<!-- IT-8 -->
+## IT-8 · CDR baseline (December 2026)
+
+Risk, compliance, cost and business case are added, and the CDR deck is frozen. After the review, the risk register and the requirement status were corrected to match the evidence (see [09_risk/RISK_REVIEW.md](09_risk/RISK_REVIEW.md)). Tagged `v1.0-cdr`.
