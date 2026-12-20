@@ -1,0 +1,43 @@
+# MATLAB / Simulink generated files
+*.asv
+*.m~
+*.autosave
+*.slx.r20*
+*.slxc
+*.mex*
+slprj/
+work/
+codegen/
+# simulation results (large, reproducible)
+08_integration_and_verification/results/*.mat
+08_integration_and_verification/results/weather_matrix_run.txt
+
+# Capella / Eclipse workspace
+.metadata/
+.settings/
+*.aird.lock
+*.lock
+
+# Blender auto-backups
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+*.bak
+.ipynb_checkpoints/
+
+# Office lock files
+~$*
+
+# temporary transfer folder
+_tmp/
+
+# operating system
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# one-time history builder
+_build_history.sh

@@ -1,0 +1,19 @@
+# Design history: PDR → CDR
+
+Each iteration below is one commit in this repository's history, in the order the design changed. Every entry records what we had, the evidence that made us change it, the decision, and what it affected (requirements, interfaces, subsystems). This is the change record behind slide 41 (configuration management). After CDR, new changes follow the same pattern: GitHub issue → assess → approve → pull request.
+
+<!-- IT-0 -->
+## IT-0 · PDR baseline (November 2026)
+
+| Area | State at PDR |
+|---|---|
+| Concept | Unmanned box with an opening roof |
+| Aircraft and energy | Generic battery eVTOL, charged on a conductive platform; charging time [TBD] |
+| Network | Stations at NSR ports, no sizing |
+| Requirements | 26 shall statements, most values [TBD] |
+| Architecture | 12 logical components in Capella, 25 interfaces |
+| Verification | Digital twin planned; freezer tests planned as the prototype |
+| Risk | 20 risks, 11 high, scored by judgement |
+
+Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the problem definition that every later iteration builds on.
+
