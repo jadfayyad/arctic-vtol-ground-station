@@ -17,3 +17,10 @@ Each iteration below is one commit in this repository's history, in the order th
 
 Steps 01 (stakeholders and SVN), 02 (ConOps) and 04 (IDEF0 functions) are the problem definition that every later iteration builds on.
 
+<!-- IT-1 -->
+## IT-1 · Aircraft: battery eVTOL → hybrid SE-VTOL
+
+- **Problem:** a battery-only VTOL cannot reach the shipping lane and come back, and lithium batteries lose capacity and power in Arctic cold. Charging on the platform also made turnaround time open-ended.
+- **Decision:** Mitsubishi SE-VTOL, a 35 kg hybrid with a gasoline engine for cruise and a battery for vertical lift. Turnaround becomes refuelling plus a 5 min lift-battery swap.
+- **Affects:** SR-02 (restore energy), TR-10 (35 kg, 3.4 m span); a new SS3 Fuel subsystem; SS4 gets battery swap and charging; UAV modifications (insulated lift battery, IR detector); risks R4, R5 and R6.
+
