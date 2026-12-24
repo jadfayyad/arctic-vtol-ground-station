@@ -75,6 +75,4 @@ git clone https://github.com/<user>/arctic-vtol-ground-station.git
 
 This repository is the CDR baseline. Released documents follow the naming rule `T4_<Document>_vX.Y_YYYYMMDD.<ext>`. After CDR every change goes through: GitHub issue (request) → impact and risk assessment → approval by the team lead → pull request with a new version → verification.
 
-## Credits
 
-Developed for the **Systems Engineering** course at the **Skolkovo Institute of Science and Technology (Skoltech)**. MIT License, see [LICENSE](LICENSE).
