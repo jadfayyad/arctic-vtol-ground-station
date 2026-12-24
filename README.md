@@ -1,6 +1,6 @@
 # T4 UAV Turnaround Station: Arctic ground stations for the Northern Sea Route
 
-**Team 4 · Systems Engineering · Skoltech · Critical Design Review, December 2026**
+**Team 4 · Systems Engineering · Critical Design Review, December 2026**
 Jad Fayad (Team Leader; simulation, integration and test) · Macmillan Gudo (Configuration Manager) · Yasir Khan (Electrical Engineer, V&V) · Varvara Vylusk (Mechanical Lead)
 
 [![Turnaround simulation](08_integration_and_verification/docs/media/preview.gif)](media/T4_turnaround_combined_v4.mp4)
